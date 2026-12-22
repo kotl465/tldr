@@ -18,4 +18,4 @@
 
 - Display help:
 
-`machinectl {{[-h|--help]}}`
+`machinectl copy-from {{[-h|--help]}}`
